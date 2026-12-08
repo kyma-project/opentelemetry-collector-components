@@ -1,6 +1,6 @@
 module github.com/kyma-project/opentelemetry-collector-components/internal/tools
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/golangci/golangci-lint/v2 v2.15.0
